@@ -1,0 +1,187 @@
+const LACE={rise:52,shoulder:0.09,soft:0.34,corner:22,gap:32};<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thư mời tốt nghiệp</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root{--red:#b5121b;--dark:#7a0a10;--cream:#f1ede4;--ink:#8a1118;--serif:"Playfair Display",Georgia,serif;--script:"Great Vibes","Snell Roundhand",cursive;--ital:"Cormorant Garamond",Georgia,serif}
+*{box-sizing:border-box;margin:0}
+html,body{background:#7a0a10}
+body{font-family:var(--serif);color:var(--ink)}
+.spacer{height:420vh}
+.stage{position:fixed;inset:0;overflow:hidden;background:radial-gradient(120% 80% at 20% 0%,#d9402b 0%,#a8141b 45%,#6f070d 100%)}
+.bokeh{position:absolute;inset:0;background:
+radial-gradient(circle at 12% 30%,rgba(255,150,110,.35) 0 7%,transparent 8%),
+radial-gradient(circle at 88% 18%,rgba(255,120,90,.3) 0 5%,transparent 6%),
+radial-gradient(circle at 80% 62%,rgba(255,90,70,.25) 0 9%,transparent 10%),
+radial-gradient(circle at 8% 75%,rgba(255,110,90,.25) 0 6%,transparent 7%),
+radial-gradient(circle at 55% 8%,rgba(255,170,120,.22) 0 4%,transparent 5%);filter:blur(3px)}
+.wrap{position:absolute;left:50%;top:0;width:min(100vw,440px);margin-left:calc(min(100vw,440px)/-2);will-change:transform}
+.head{text-align:center;color:#fff;padding-top:calc(env(safe-area-inset-top,0px) + 34px);height:170px}
+.head h1{font-weight:400;font-size:25px;letter-spacing:.06em;text-transform:uppercase}
+.head .to{margin-top:14px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.head .name{font-family:var(--script);font-size:44px;line-height:1;margin-left:6px;vertical-align:middle;text-transform:none;letter-spacing:0}
+.card{position:relative;z-index:1;margin:0;padding:420px 22px 80px;text-align:center}
+.cw{position:relative;margin:0 26px}
+.cw svg{position:absolute;left:-20px;top:-20px;overflow:visible;pointer-events:none;filter:drop-shadow(0 3px 5px rgba(0,0,0,.28))}
+.photo{position:absolute;left:4%;right:4%;top:-86px;height:520px;display:flex;justify-content:center;cursor:pointer;
+-webkit-mask-image:linear-gradient(#000 62%,transparent 96%);mask-image:linear-gradient(#000 62%,transparent 96%)}
+.photo img{height:100%;max-width:100%;object-fit:contain;object-position:top;filter:drop-shadow(8px 12px 10px rgba(0,0,0,.25))}
+.photo input{display:none}
+.sec{padding:14px 0;border-bottom:1px dashed var(--ink);position:relative}
+.sec:last-child{border-bottom:0}
+.sec h2{font-weight:500;font-size:22px;letter-spacing:.04em;text-transform:uppercase}
+.sec p{font-family:var(--ital);font-style:italic;font-weight:500;font-size:15px;line-height:1.55;margin-top:6px}
+.sec .big{font-family:var(--serif);font-style:normal;font-size:19px;letter-spacing:.08em}
+.sec svg{position:absolute;left:4px;top:50%;margin-top:-17px;width:30px;height:34px}
+.sec a{color:inherit}
+ol{list-style:none;padding:0}
+.env{position:absolute;left:0;right:0;bottom:0;height:34vh;min-height:230px;will-change:transform;filter:drop-shadow(0 -8px 14px rgba(0,0,0,.35))}
+.env .back{position:absolute;inset:0;background:linear-gradient(180deg,#a30d14,#8d0911);clip-path:polygon(0 16%,50% 64%,100% 16%,100% 100%,0 100%)}
+.env .l,.env .r{position:absolute;bottom:0;top:16%;width:50%;background:repeating-linear-gradient(45deg,rgba(0,0,0,.05) 0 2px,transparent 2px 4px),#9b0c13}
+.env .l{left:0;clip-path:polygon(0 0,100% 48%,100% 100%,0 100%)}
+.env .r{right:0;clip-path:polygon(100% 0,0 48%,0 100%,100% 100%);background-color:#8a0a11}
+.env .fold{position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(8deg,transparent 49.6%,rgba(0,0,0,.25) 50%,transparent 50.6%),linear-gradient(-8deg,transparent 49.6%,rgba(0,0,0,.25) 50%,transparent 50.6%)}
+.seal{position:absolute;left:50%;top:32%;width:92px;height:92px;margin-left:-46px;border-radius:50%;
+background:radial-gradient(circle at 35% 30%,#fff,#c9c9c9 40%,#8d8d8d 75%,#bdbdbd);box-shadow:0 6px 12px rgba(0,0,0,.45),inset 0 0 0 4px rgba(255,255,255,.35)}
+.seal::after{content:"";position:absolute;inset:12px;border-radius:50%;border:2px dashed rgba(70,70,70,.55);
+background:radial-gradient(circle,rgba(0,0,0,.18) 0 18%,transparent 19%)}
+.seal b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--script);font-size:30px;color:rgba(60,60,60,.7);z-index:1;font-weight:400}
+.class{position:absolute;left:0;right:0;bottom:34px;text-align:center;color:#fff;font-size:8px;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.hint{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 8px);text-align:center;color:#fff;font-size:11px;opacity:.7;z-index:5;pointer-events:none}
+</style>
+</head>
+<body>
+<div class="spacer"></div>
+<div class="stage">
+  <div class="bokeh"></div>
+  <div class="wrap" id="wrap">
+    <div class="head">
+      <h1 id="title"></h1>
+      <div class="to">Thân mời <span class="name" id="guest"></span></div>
+    </div>
+    <div class="cw" id="cw"><svg id="lace"></svg>
+    <div class="card" id="card">
+      <label class="photo" id="photo" title="Chạm để chọn ảnh của bạn">
+        <img id="img" alt="Ảnh tốt nghiệp" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 520'%3E%3Cellipse cx='150' cy='110' rx='52' ry='62' fill='%23e9d9d0'/%3E%3Cpath d='M40 260c0-60 50-84 110-84s110 24 110 84v260H40z' fill='%23fff'/%3E%3Cpath d='M70 330l160-50 14 60-160 50z' fill='%23f2c9c4' stroke='%23c88' stroke-width='3'/%3E%3Ctext x='150' y='40' font-size='15' text-anchor='middle' fill='%238a1118' font-family='sans-serif'%3EChạm để thêm ảnh%3C/text%3E%3C/svg%3E">
+        <input type="file" accept="image/*" id="file">
+      </label>
+      <div class="sec" id="s-place"><svg viewBox="0 0 30 34"><path d="M15 1C8 1 3 6 3 13c0 9 12 20 12 20s12-11 12-20C27 6 22 1 15 1z" fill="#c8101a"/><circle cx="15" cy="13" r="5" fill="#f1ede4"/></svg><h2>Địa điểm</h2><p id="place"></p></div>
+      <div class="sec"><svg viewBox="0 0 30 34"><rect x="2" y="7" width="26" height="24" rx="5" fill="#c8101a"/><rect x="2" y="7" width="26" height="6" rx="3" fill="#8a0a11"/><g fill="#f1ede4"><rect x="6" y="16" width="5" height="4" rx="1"/><rect x="12.5" y="16" width="5" height="4" rx="1"/><rect x="19" y="16" width="5" height="4" rx="1"/><rect x="6" y="22" width="5" height="4" rx="1"/><rect x="12.5" y="22" width="5" height="4" rx="1"/><rect x="19" y="22" width="5" height="4" rx="1"/></g><path d="M9 2v8M21 2v8" stroke="#c8101a" stroke-width="3" stroke-linecap="round"/></svg><h2>Thời gian</h2><p class="big" id="date"></p><p id="time" style="margin-top:2px;font-size:13px"></p></div>
+      <div class="sec"><svg viewBox="0 0 30 34"><path d="M15 1C8 1 3 6 3 13c0 9 12 20 12 20s12-11 12-20C27 6 22 1 15 1z" fill="#c8101a"/><circle cx="15" cy="13" r="8" fill="#f1ede4"/><text x="15" y="18" font-size="13" font-weight="700" text-anchor="middle" fill="#c8101a" font-family="sans-serif">P</text></svg><h2>Gửi xe</h2><ol id="parking"></ol></div>
+      <div class="sec"><svg viewBox="0 0 30 34"><circle cx="15" cy="17" r="15" fill="#c8101a"/><path d="M10 9l3 .5 1.2 3.5-2 1.5a10 10 0 0 0 4.3 4.3l1.5-2 3.5 1.2.5 3c0 1-1 2-2 2C13 22 8 17 8 11c0-1 1-2 2-2z" fill="#f1ede4"/></svg><h2>Liên hệ</h2><p><a id="phone" href="#"></a></p></div>
+    </div></div>
+    <div style="height:40px"></div>
+  </div>
+  <div class="env" id="env">
+    <div class="back"></div><div class="l"></div><div class="r"></div><div class="fold"></div>
+    <div class="seal"><b>K</b></div>
+    <div class="class">Class of 2026</div>
+  </div>
+  <div class="hint" id="hint">Cuộn xuống để mở thiệp</div>
+</div>
+<script>
+/* ====== SỬA THÔNG TIN Ở ĐÂY ====== */
+const CONFIG={
+  title:"Thư mời tốt nghiệp",
+  guest:"Nhã Ngu",
+  place:["Trường Đại học Kiến trúc TP.HCM","196 Pasteur, Phường Xuân Hòa, TPHCM"],
+  date:"08 . 12 . 2026",
+  time:"10.00 - 12.00 AM",
+  parking:["Công viên Phan Đình Phùng","Hồ Con Rùa","136 Nguyễn Đình Chiểu","Bãi xe bên cạnh Saigon Mainsion","Bãi xe bên cạnh Avocado Cafe"],
+  phone:"0372122350",phoneName:"Ngọc"
+};
+/* ================================== */
+const $=id=>document.getElementById(id);
+$("title").textContent=CONFIG.title;
+/* Tên khách: ?ten=Nhã%20Ngu  hoặc  #nha-ngu (tra trong GUESTS) */
+const GUESTS={"nha-ngu":"Nhã Ngu","minh-anh":"Minh Anh"};
+function guestName(){
+  const q=new URLSearchParams(location.search).get("ten");
+  if(q)return q.slice(0,40);
+  const h=decodeURIComponent(location.hash.slice(1)).toLowerCase();
+  if(GUESTS[h])return GUESTS[h];
+  if(h)return h.replace(/-/g," ").replace(/\b\w/g,c=>c.toUpperCase()).slice(0,40);
+  return CONFIG.guest;
+}
+$("guest").textContent=guestName();
+$("place").innerHTML=CONFIG.place.join("<br>");
+$("date").textContent=CONFIG.date;
+$("time").textContent=CONFIG.time;
+$("parking").innerHTML=CONFIG.parking.map((t,i)=>"<li><p style='margin-top:0'>"+(i+1)+". "+t+"</p></li>").join("");
+$("phone").textContent=CONFIG.phone+" ("+CONFIG.phoneName+")";
+$("phone").href="tel:"+CONFIG.phone;
+$("file").addEventListener("change",e=>{
+  const f=e.target.files[0];if(!f)return;
+  $("img").src=URL.createObjectURL(f);
+});
+/* Viền ren: chuỗi hoa tròn nối nhau, thẻ có vòm cong lên ở trên và cong xuống ở dưới */
+function drawLace(){
+  const card=$("card"),svg=$("lace"),m=20,W=card.offsetWidth,H=card.offsetHeight,D=54,step=32;
+  const sw=W+2*m,sh=H+2*m;
+  svg.setAttribute("width",sw);svg.setAttribute("height",sh);svg.setAttribute("viewBox","0 0 "+sw+" "+sh);
+  const bez=(a,b,c,d,n)=>{const o=[];for(let i=1;i<=n;i++){const t=i/n,u=1-t;o.push([u*u*u*a[0]+3*u*u*t*b[0]+3*u*t*t*c[0]+t*t*t*d[0],u*u*u*a[1]+3*u*u*t*b[1]+3*u*t*t*c[1]+t*t*t*d[1]])}return o};
+  const ln=(a,b,n)=>Array.from({length:n},(_,i)=>[a[0]+(b[0]-a[0])*(i+1)/n,a[1]+(b[1]-a[1])*(i+1)/n]);
+  const f=18,sd=W*.09,Lh=W/2-sd,top=[[0,D+f]];
+  for(let i=1;i<=12;i++){const t=i/12,u=1-t;top.push([t*t*f,u*u*(D+f)+2*u*t*D+t*t*D]);}
+  top.push(...ln([f,D],[sd,D],8));
+  top.push(...bez([sd,D],[sd+.42*Lh,D],[W/2-.42*Lh,0],[W/2,0],60));
+  top.push(...bez([W/2,0],[W/2+.42*Lh,0],[W-sd-.42*Lh,D],[W-sd,D],60));
+  top.push(...ln([W-sd,D],[W-f,D],8));
+  for(let i=1;i<=12;i++){const t=i/12,u=1-t;top.push([u*u*(W-f)+2*u*t*W+t*t*W,u*u*D+2*u*t*D+t*t*(D+f)]);}
+  const bot=top.slice().reverse().map(q=>[q[0],H-q[1]]);
+  const pts=top.concat(ln([W,D+f],[W,H-D-f],20),bot,ln([0,H-D-f],[0,D+f],20));
+  const cum=[0];
+  for(let i=1;i<pts.length;i++)cum.push(cum[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]));
+  const L=cum[cum.length-1],n=Math.round(L/step);
+  let petals="";
+  for(let k=0;k<30;k++){const a=k*2*Math.PI/30;petals+='<circle cx="'+(17.4*Math.cos(a)).toFixed(2)+'" cy="'+(17.4*Math.sin(a)).toFixed(2)+'" r="1.9"/>';}
+  let out='<defs><mask id="lm" maskUnits="userSpaceOnUse" x="-20" y="-20" width="40" height="40"><rect x="-20" y="-20" width="40" height="40" fill="#fff"/>'
+   +'<circle r="13.6" fill="none" stroke="#000" stroke-width="4" stroke-dasharray="1.3 2.1"/>'
+   +'<circle r="9.4" fill="none" stroke="#000" stroke-width="2.6" stroke-dasharray="1.1 1.9"/>'
+   +'<circle r="6" fill="none" stroke="#000" stroke-width="1.3"/><circle r="3" fill="none" stroke="#000" stroke-width="1.3"/></mask>'
+   +'<symbol id="med" viewBox="-20 -20 40 40" overflow="visible"><g mask="url(#lm)" fill="#fff"><circle r="16.4"/>'+petals+'</g></symbol></defs>';
+  let j=1;
+  for(let i=0;i<n;i++){
+    const t=i*L/n;
+    while(j<cum.length-1&&cum[j]<t)j++;
+    const f=(t-cum[j-1])/((cum[j]-cum[j-1])||1),a=pts[j-1],b=pts[j];
+    const x=a[0]+(b[0]-a[0])*f+m-18,y=a[1]+(b[1]-a[1])*f+m-18;
+    out+='<use href="#med" x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="36" height="36"/>';
+  }
+  out+='<path fill="#f1ede4" d="M'+pts.map(q=>(q[0]+m).toFixed(1)+","+(q[1]+m).toFixed(1)).join("L")+'Z"/>';
+  svg.innerHTML=out;
+}
+drawLace();
+addEventListener("resize",drawLace);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(drawLace);
+const wrap=$("wrap"),env=$("env"),hint=$("hint");
+function update(){
+  const vh=innerHeight,max=document.documentElement.scrollHeight-vh;
+  const p=max>0?Math.min(1,Math.max(0,scrollY/max)):0;
+  const shift=Math.max(0,wrap.offsetHeight-vh+10);
+  wrap.style.transform="translateY("+(-p*shift)+"px)";
+  const e=Math.max(0,(p-.72)/.28);
+  env.style.transform="translateY("+(e*115)+"%)";
+  hint.style.opacity=p>.03?0:.7;
+}
+addEventListener("scroll",update,{passive:true});
+addEventListener("resize",update);
+update();
+/* tự cuộn như video, dừng khi người xem chạm/cuộn */
+let auto=true;
+["wheel","touchstart","keydown","mousedown"].forEach(ev=>addEventListener(ev,()=>auto=false,{passive:true}));
+setTimeout(()=>{
+  const t0=performance.now(),dur=12000,max=document.documentElement.scrollHeight-innerHeight;
+  (function step(t){
+    if(!auto||scrollY>0&&t-t0<50&&false)return;
+    const k=Math.min(1,(t-t0)/dur),ease=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+    scrollTo(0,ease*max);
+    if(k<1)requestAnimationFrame(step);
+  })(t0);
+},1200);
+</script>
+</body>
+</html>
